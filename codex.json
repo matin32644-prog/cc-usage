@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-07 02:17",
+ "got": "2026-12-07 02:17",
+ "warn": "",
+ "rows": [
+  {
+   "k": "five_hour",
+   "label": "5시간",
+   "pct": 0,
+   "reset": "12/7 07:17",
+   "reset_at": "2026-12-07T07:17",
+   "line": 0
+  },
+  {
+   "k": "seven_day",
+   "label": "주간",
+   "pct": 2,
+   "reset": "12/11 03:10",
+   "reset_at": "2026-12-11T03:10",
+   "line": 42.9,
+   "day": 3,
+   "proj": "41%p 덜 씀 · 이 속도면 리셋 때 약 5%",
+   "proj_over": false
+  }
+ ],
+ "img": "https://raw.githubusercontent.com/matin32644-prog/cc-usage/data/codex_202612070217.png"
+}

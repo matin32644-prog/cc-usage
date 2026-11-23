@@ -1,0 +1,45 @@
+{
+ "updated": "2026-12-07 02:12",
+ "got": "2026-12-07 02:12",
+ "warn": "",
+ "rows": [
+  {
+   "k": "five_hour",
+   "label": "Gemini 5시간",
+   "pct": 17,
+   "reset": "12/7 02:27",
+   "reset_at": "2026-12-07T02:27",
+   "line": 95
+  },
+  {
+   "k": "seven_day",
+   "label": "Gemini 주간",
+   "pct": 4,
+   "reset": "12/13 21:27",
+   "reset_at": "2026-12-13T21:27",
+   "line": 14.3,
+   "day": 1,
+   "proj": "10%p 덜 씀",
+   "proj_over": false
+  },
+  {
+   "k": "five_hour",
+   "label": "Claude 5시간",
+   "pct": 0,
+   "reset": "",
+   "reset_at": ""
+  },
+  {
+   "k": "seven_day",
+   "label": "Claude 주간",
+   "pct": 44,
+   "reset": "12/9 11:39",
+   "reset_at": "2026-12-09T11:39",
+   "line": 71.4,
+   "day": 5,
+   "proj": "27%p 덜 씀 · 이 속도면 리셋 때 약 67%",
+   "proj_over": false
+  }
+ ],
+ "img": "https://raw.githubusercontent.com/matin32644-prog/cc-usage/data/agy_202612070212.png"
+}
