@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-27 06:47",
+ "got": "2026-12-27 06:47",
+ "warn": "",
+ "rows": [
+  {
+   "k": "five_hour",
+   "label": "5시간",
+   "pct": 0,
+   "reset": "12/27 11:47",
+   "reset_at": "2026-12-27T11:47",
+   "line": 0
+  },
+  {
+   "k": "seven_day",
+   "label": "주간",
+   "pct": 10,
+   "reset": "1/2 15:26",
+   "reset_at": "2027-01-02T15:26",
+   "line": 14.3,
+   "day": 1,
+   "proj": "4%p 덜 씀 · 이 속도면 토 00시쯤 바닥",
+   "proj_over": true
+  }
+ ],
+ "img": "https://raw.githubusercontent.com/matin32644-prog/cc-usage/data/codex_202612270647.png"
+}
