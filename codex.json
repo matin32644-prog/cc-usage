@@ -1,0 +1,15 @@
+{
+ "updated": "2027-01-03 03:17",
+ "got": "2027-01-03 03:17",
+ "warn": "",
+ "rows": [
+  {
+   "k": "w43200",
+   "label": "30일",
+   "pct": 0,
+   "reset": "2/2 03:17",
+   "reset_at": "2027-02-02T03:17"
+  }
+ ],
+ "img": "https://raw.githubusercontent.com/matin32644-prog/cc-usage/data/codex_202701030317.png"
+}
