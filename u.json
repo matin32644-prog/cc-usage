@@ -1,0 +1,26 @@
+{
+ "updated": "2026-12-12 23:52",
+ "got": "2026-12-12 23:52",
+ "warn": "",
+ "rows": [
+  {
+   "k": "session",
+   "label": "5시간",
+   "pct": 0,
+   "reset": "",
+   "reset_at": ""
+  },
+  {
+   "k": "weekly_all",
+   "label": "주간 전체",
+   "pct": 0,
+   "reset": "12/19 17:00",
+   "reset_at": "2026-12-19T17:00",
+   "line": 14.3,
+   "day": 1,
+   "proj": "14%p 덜 씀",
+   "proj_over": false
+  }
+ ],
+ "img": "https://raw.githubusercontent.com/matin32644-prog/cc-usage/data/u_202612122352.png"
+}
